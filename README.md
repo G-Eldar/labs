@@ -7,3 +7,4 @@
 - `lab_05_vehicle_project` — Объектно-ориентированное программирование в Python
 - `lab_06_task_manager` — Разработка GUI-приложений на PyQt6
 - `lab_07_code_quality_lab` — Качество и надёжность Python-кода
+- `lab_08_linux` — Основы операционных систем Linux
